@@ -10,7 +10,7 @@
 | email           | string(100) | not null, unique      |
 | phone           | integer(10) | not null, unique      |
 | birthday        | text        | not null              |
-| hashed_password | string      | not null              |
+| hashed_password | string(255) | not null              |
 | profile_img     | text        | not null              |
 | cover_img       | text        | not null              |
 | bio             | text        | not null              |
