@@ -77,8 +77,8 @@
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary key |
-| user_id      | varchar   | not null              |
-| follows_id   | varchar   | not null              |
+| user_id      | integer   | not null              |
+| follows_id   | integer   | not null              |
 | created_at   | datetime  | not null              |
 - A `follower` hasMany `users`
 - A `follower` belongsTo a `user`
