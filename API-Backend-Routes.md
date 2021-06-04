@@ -7,7 +7,7 @@
 - `DELETE /api/auth/` Logs out a user 
 
 ### Home
-- `GET /api/home` Returns all tweets
+- `GET /api/tweets` Returns all tweets
 
 ### Profile
 - `GET /api/user/:id` Returns the profile information for one user
